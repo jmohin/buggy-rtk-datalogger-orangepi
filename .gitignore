@@ -1,0 +1,26 @@
+# Data files (large, binary)
+data/raw/*.ubx
+data/base/*.ubx
+data/processed/*.pos
+data/processed/*.obs
+data/processed/*.nav
+data/csv/*.csv
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated HTML reports
+*_analysis.html
